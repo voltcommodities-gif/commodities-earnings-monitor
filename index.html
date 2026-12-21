@@ -197,7 +197,7 @@
 </div>
 
 <script id="data" type="application/json">{
-  "checked_at": "2026-12-14T10:16:14Z",
+  "checked_at": "2026-12-21T10:30:00Z",
   "companies": [
     {
       "id": "exxonmobil",
@@ -290,7 +290,7 @@
         "gold",
         "copper"
       ],
-      "status": "gap"
+      "status": "needs_verification"
     },
     {
       "id": "valero-energy",
@@ -5996,6 +5996,65 @@
       "generated_by": "weekly-refresh-agent",
       "generated_at": "2026-12-07T18:00:00Z",
       "note_for_reviewer": "1) Esta entrada usa como fonte primária o MD&A anual auditado (exercício encerrado 31/12/2025, documento corrente em 01/04/2026) — texto integral obtido e lido na íntegra (16 páginas) via mirror AWS S3 da própria companhia, com todas as cifras extraídas literalmente do documento, sem estimativa. 2) HÁ FORTE INDÍCIO de que existe um filing mais recente — MD&A intermediário para os seis meses encerrados em 30/06/2026 (OTC Markets filing ID 586361, título 'Management Discussion and Analysis Three and Six Months Ended June 30, 2026', aparecendo de forma consistente em duas buscas independentes; agregador terceiro reporta data de protocolo ~19/08/2026), que tornaria este relatório anual TECNICAMENTE desatualizado como 'filing mais recente'. NÃO foi possível recuperar o conteúdo desse documento nesta sessão: otcmarkets.com, sedarplus.ca, newsfilecorp.com, barchart.com, stocktitan.net, financialreports.eu e gtresourcesinc.com retornaram falha de resolução DNS na ferramenta de fetch desta sessão de pesquisa (sandbox de rede restrito). Optou-se deliberadamente por reportar o anual de 2025 (dados 100% reais e verificados) em vez de inventar/estimar números do 1S2026, em linha com a regra de nunca fabricar cifra. 3) RECOMENDAÇÃO: na próxima atualização, tentar novamente acessar o filing OTC Markets 586361 (ou a via SEDAR+ equivalente) com rede não restrita, e substituir esta entrada pelo H1 2026 caso confirmado. 4) Regra de atualidade de imprensa (07/07/2026): nenhuma notícia de imprensa foi citada em commentary_sources porque nenhuma cobertura específica sobre earnings (datada ou não) foi encontrada para esta empresa — ver tabs.commodity_commentary para detalhe das buscas realizadas. 5) Cuidado: distinguir claramente que o MD&A de 2025 é 'ano encerrado 31/12/2025' e NÃO deve ser confundido com o interino de 1S2026 (30/06/2026) quando a próxima atualização for feita — são documentos e períodos distintos."
+    },
+    "barrick-mining": {
+      "company_id": "barrick-mining",
+      "company_name": "Barrick Mining Corporation",
+      "commodities": [
+        "gold",
+        "copper"
+      ],
+      "accession_number": "Sem número de acesso EDGAR/6-K confirmado de forma independente nesta pesquisa — acesso direto a sec.gov e barrick.com bloqueado nesta sessão (restrição de rede do sandbox); conteúdo confirmado via trechos citados em resultados de busca (WebSearch), não por leitura direta dos documentos. Ver note_for_reviewer.",
+      "document_type": "corporate_update",
+      "document_type_label": "Atualização Corporativa — Ataque Armado em Reko Diq, Evacuação e Declaração de Força Maior (dezembro de 2026)",
+      "sources": [
+        {
+          "filename": "statement-on-reko-diq-operations.htm",
+          "label": "Barrick Mining — \"Statement on Reko Diq Operations\" (comunicado oficial da empresa sobre a declaração de força maior), 18/12/2026",
+          "source_url": "https://www.barrick.com/English/operations/reko-diq/statement-on-reko-diq-operations/default.aspx",
+          "captured_at": "2026-12-21T10:30:00Z"
+        },
+        {
+          "filename": "update-on-the-reko-diq-project-in-pakistan.htm",
+          "label": "Barrick Mining — \"Update on the Reko Diq Project in Pakistan\" (confirmação de evacuação de funcionários e contratados), 15/12/2026",
+          "source_url": "https://www.barrick.com/English/operations/reko-diq/update-on-the-reko-diq-project-in-pakistan/default.aspx",
+          "captured_at": "2026-12-21T10:30:00Z"
+        },
+        {
+          "filename": "barrick-confirms-fatalities-following-attack-at-reko-diq.htm",
+          "label": "Barrick Mining — \"Barrick Confirms Fatalities Following Attack at Reko Diq\" (comunicado oficial confirmando vítimas fatais)",
+          "source_url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/",
+          "captured_at": "2026-12-21T10:30:00Z"
+        }
+      ],
+      "tabs": {
+        "earnings_summary": "Não há resultado financeiro/earnings nesta atualização — o evento é de natureza operacional e de segurança, não um release de resultados. Na noite de 04-05/12/2026 (a própria Barrick data o ataque em 04/12/2026; parte da imprensa cita 05/12/2026 — divergência não resolvida nesta pesquisa), militantes separatistas atacaram o acampamento de trabalhadores do projeto de cobre-ouro Reko Diq, no distrito de Chagai, Baluchistão, Paquistão, fazendo reféns. Segundo comunicado oficial da Barrick, quatro funcionários da empresa e quatro contratados morreram no ataque [Barrick - \"Barrick Confirms Fatalities\"]; cobertura de imprensa (não confirmada de forma independente pela empresa nos termos exatos) cita vítimas de diferentes nacionalidades, incluindo um cidadão australiano. Em 15/12/2026, a Barrick confirmou que todos os funcionários e contratados remanescentes no local foram evacuados em segurança e que todas as operações no projeto permanecem suspensas [Barrick - \"Update on the Reko Diq Project\"]. Em 18/12/2026, a Barrick — na qualidade de Operadora do projeto — emitiu um aviso formal de força maior (\"notice of force majeure\") aos parceiros nomeados da joint venture, nos termos do acordo de joint venture do Reko Diq, em decorrência direta do ataque [Barrick - \"Statement on Reko Diq Operations\": \"Barrick, as Operator of the Reko Diq Project, has timely issued a notice of force majeure to our named counterparties in accordance with the terms of our joint venture\"]. A empresa afirma seguir em diálogo com seus parceiros de joint venture (empresas estatais federais paquistanesas e o Governo do Balochistão, que juntos detêm os 50% do projeto não pertencentes à Barrick) e com autoridades governamentais, mas não indicou prazo para retomada das operações nem divulgou qualquer estimativa de impacto financeiro, de custo ou de cronograma decorrente deste episódio até esta checagem. Vale notar que, já antes do ataque, em 26/03/2026, a Barrick havia anunciado desaceleração do desenvolvimento do projeto e extensão de sua revisão de segurança por 12 meses (até meados de 2027), citando deterioração da segurança no Paquistão e na região — um evento anterior e distinto, que não deve ser confundido com a suspensão operacional e a força maior decorrentes do ataque de dezembro.",
+        "conference_call_summary": "Não há teleconferência aplicável a este evento. Trata-se de comunicados corporativos pontuais (não um earnings release), e não foi identificada nesta pesquisa nenhuma conference call dedicada ao ataque, à evacuação ou à declaração de força maior em Reko Diq.",
+        "commodity_commentary": "A declaração de força maior de 18/12/2026 foi noticiada especificamente pela imprensa de negócios: a Nikkei Asia publicou \"Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan\", e o jornal paquistanês de referência em economia e negócios Business Recorder noticiou \"Barrick Mining declares force majeure at Pakistan's Reko Diq\" [Nikkei Asia; Business Recorder]. O portal paquistanês de tecnologia/negócios ProPakistani também cobriu o episódio em 21/12/2026 sob o título \"Barrick Declares Force Majeure at Reko Diq After Deadly Attack\" [ProPakistani]. Nenhuma matéria da Bloomberg ou da Reuters especificamente sobre esta declaração de força maior foi localizada nesta sessão de pesquisa, apesar de buscas direcionadas — a única cobertura Bloomberg identificada sobre o projeto é de 26/03/2026 (desaceleração anterior do desenvolvimento), portanto desatualizada e fora do escopo desta varredura, e por isso não foi citada como notícia atual. Nenhuma das matérias localizadas trouxe uma reação de preço de ação específica e independentemente verificada (ex.: variação percentual do dia da ação ABX) atribuída a este evento — nenhum número desse tipo é reportado aqui para evitar fabricação. Ver note_for_reviewer quanto às lacunas de cobertura de primeira linha (Bloomberg/Reuters/FT/WSJ)."
+      },
+      "commentary_sources": [
+        {
+          "outlet": "Nikkei Asia",
+          "title": "Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan",
+          "url": "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan",
+          "captured_at": "2026-12-21T10:30:00Z"
+        },
+        {
+          "outlet": "Business Recorder",
+          "title": "Barrick Mining declares force majeure at Pakistan's Reko Diq",
+          "url": "https://www.brecorder.com/news/40454617/barrick-mining-declares-force-majeure-at-pakistans-reko-diq",
+          "captured_at": "2026-12-21T10:30:00Z"
+        },
+        {
+          "outlet": "ProPakistani",
+          "title": "Barrick Declares Force Majeure at Reko Diq After Deadly Attack",
+          "url": "https://propakistani.pk/2026/12/21/barrick-declares-force-majeure-at-reko-diq-after-deadly-attack/",
+          "captured_at": "2026-12-21T10:30:00Z"
+        }
+      ],
+      "generated_by": "weekly-freshness-check-agent",
+      "generated_at": "2026-12-21T10:30:00Z",
+      "note_for_reviewer": "Primeira entrada de filing para esta empresa no painel (status anterior era 'gap' — ausência de filing sinalizada). Evento identificado na varredura semanal de atualidade (checked_at anterior: 2026-12-14T10:16:14Z): ataque armado ao acampamento do projeto Reko Diq, seguido de evacuação (15/12) e declaração formal de força maior (18/12/2026), tudo dentro da janela de atualidade exigida. LIMITAÇÕES DESTA PESQUISA, a sinalizar explicitamente: (1) acesso direto (fetch) a sec.gov e a barrick.com foi bloqueado pela política de rede desta sessão (sandbox) — todo o conteúdo dos comunicados da Barrick citado acima foi confirmado via trechos/citações retornados por busca (WebSearch), não por leitura direta da página ou do documento original; recomenda-se verificação direta em sessão com acesso de rede menos restrito. (2) Não foi possível confirmar um número de acesso (accession number) de eventual Form 6-K na SEC EDGAR referente a este episódio. (3) Fontes divergem na data exata do ataque (04/12 segundo a Barrick vs. 05/12 segundo parte da imprensa) e, em menor grau, no número/nacionalidade exatos das vítimas — a Barrick fala em quatro funcionários e quatro contratados; isso NÃO foi harmonizado arbitrariamente com números divergentes da imprensa geral (ex.: contagens de reféns/baixas de fontes paquistanesas e agências de notícias gerais), que tratam de um evento de segurança mais amplo e não são fontes de imprensa financeira sobre o evento corporativo em si. (4) Apesar de busca dedicada, nenhuma cobertura Bloomberg ou Reuters especificamente sobre a força maior foi encontrada — usou-se Nikkei Asia/Business Recorder/ProPakistani como fallback regional/especializado confiável, conforme previsto no CLAUDE.md. (5) A Barrick não divulgou, até esta checagem, nenhuma estimativa de impacto financeiro, de custo de seguro ou de guidance de produção/capex decorrente da suspensão — qualquer afirmação nesse sentido seria fabricação; se e quando a empresa divulgar números, uma atualização futura deve substituí-los aqui. Recomenda-se à próxima varredura: (a) confirmar o 6-K na EDGAR quando o acesso de rede permitir, (b) verificar se há cobertura Bloomberg/Reuters publicada após esta checagem, e (c) acompanhar qualquer atualização sobre prazo de retomada das operações."
     }
   }
 }</script>
